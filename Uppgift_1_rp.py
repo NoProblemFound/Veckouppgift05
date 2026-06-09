@@ -39,7 +39,7 @@ def test_empty_list():
     assert actual == expected #Simulera ett fel
 
 def test_number_list():
-# TODO: testa med listor som har ett, två respektive fem element.
+
     assert sum_list([5]) == 5
     assert sum_list([1,2]) == 3
     assert sum_list([1,2,3,4,5]) ==6 #Simulerar ett fel
